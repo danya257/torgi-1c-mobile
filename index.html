@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>Тендеры 1С</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Тендеры 1С</h1>
+      <p>Открытые закупки на внедрение, доработку и сопровождение</p>
+    </header>
+    <section class="filters" aria-label="Фильтры закупок">
+      <label>Поиск<input id="search" type="search" placeholder="Название, заказчик или номер"></label>
+      <label>Конфигурация<select id="kind"><option value="">Все конфигурации</option><option>УАТ</option><option>ERP / УПП / УХ</option><option>ЗУП</option><option>Документооборот</option><option>Прочие 1С</option></select></label>
+      <label>Площадка<select id="source"><option value="">Все площадки</option></select></label>
+    </section>
+    <div class="summary">
+      <p id="count" role="status">Загружаю закупки…</p>
+      <p>Сроки подачи заявок указаны по Москве</p>
+    </div>
+    <ul id="tenders" class="tenders" aria-label="Открытые закупки"></ul>
+    <footer><p id="freshness" role="status"></p><ul id="sources" aria-label="Последнее обновление площадок"></ul></footer>
+  </main>
+</body>
+</html>
